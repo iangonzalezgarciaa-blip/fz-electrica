@@ -1117,6 +1117,17 @@ body[data-mode="edit"] #btnEdit[disabled]{
 #btnClearItems.btn-ghost {
   background: linear-gradient(135deg, var(--accent-light), var(--accent-deep)) !important;
   color: #ffffff !important;
+  @media print {
+  .field-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cover-fields .field-card:first-child {
+    break-before: page;
+    page-break-before: always;
+  }
+}
 }
 }
 }
