@@ -1087,4 +1087,36 @@ body[data-mode="edit"] #btnEdit[disabled]{
     min-width:0;
     width:auto;
   }
+  #btnCancelEdit,
+  #btnSort,
+  #btnClearItems {
+  background: linear-gradient(135deg, var(--accent-light), var(--accent-deep));
+  color: #fff;
+  border: none;
+  /* Botones del panel izquierdo en azul */
+#btnCancelEdit,
+#btnSort,
+#btnClearItems {
+  background: linear-gradient(135deg, var(--accent-light), var(--accent-deep)) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255,255,255,.18) !important;
+  box-shadow: 0 10px 28px rgba(0,0,0,.16);
+}
+
+/* Hover consistente */
+#btnCancelEdit:hover,
+#btnSort:hover,
+#btnClearItems:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+/* Por si alguno venía como ghost */
+#btnCancelEdit.btn-ghost,
+#btnSort.btn-ghost,
+#btnClearItems.btn-ghost {
+  background: linear-gradient(135deg, var(--accent-light), var(--accent-deep)) !important;
+  color: #ffffff !important;
+}
+}
 }
