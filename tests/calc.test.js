@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert";
-import * as C from "../src/lib/calc.js";
+import * as C from "../web/src/lib/calc.js";
 const mano = { kind: "mano", qty: 1, unitPrice: 100000 }, mat = { qty: 2, unitPrice: 5000 };
 test("boleta sumada encima", () => assert.strictEqual(C.compute([mano], { on: true, rate: 15.25 }).total, 117994));
 test("boleta solo sobre mano de obra", () => assert.strictEqual(C.compute([mano, mat], { on: true, rate: 15.25 }).total, 127994));

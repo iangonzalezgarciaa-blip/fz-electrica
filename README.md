@@ -6,9 +6,11 @@ Aplicación en React para armar presupuestos eléctricos y exportarlos a PDF A4.
 npm install
 npm run dev     # desarrollo
 npm test        # cálculos
-npm run build   # versión publicable en dist/
+npm run build   # compila index.html y assets/ en la raíz (súbelos con el commit)
 ```
+
+El código está en `web/`. GitHub Pages publica la raíz de `main`.
 
 Los presupuestos, borradores y catálogo se guardan en el navegador. Usa **Guardados → Exportar respaldo** para tener una copia.
 
-La retención de boleta de honorarios se elige según el año de la fecha del presupuesto (`src/lib/calc.js`).
+La retención de boleta de honorarios se elige según el año de la fecha del presupuesto (`web/src/lib/calc.js`).
