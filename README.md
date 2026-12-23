@@ -45,6 +45,9 @@ En **Cliente** activa o desactiva RUT, teléfono, email y dirección. Con **+ Ag
 - **Usar como base** crea uno nuevo a partir de otro.
 - Los datos quedan **solo en ese navegador**. Usa **Guardados → Exportar respaldo** de vez en cuando, y **Importar respaldo** para pasarlos a otro equipo.
 
+## Autor
+Ian González García, programador · iangonzalezgarciaa@gmail.com · [LinkedIn](https://www.linkedin.com/in/ian-ignacio-gonz%C3%A1lez-garcia-3857533a7/)
+
 ## Para modificar la página
 El código está en `web/`. GitHub Pages publica la raíz de `main`.
 

@@ -20,7 +20,7 @@ button:disabled{opacity:.35;cursor:default}
 .btn.danger{color:var(--danger)}
 .tabs{display:none}
 
-.layout{display:grid;grid-template-columns:minmax(340px,440px) 1fr;height:calc(100vh - 57px)}
+.layout{display:grid;grid-template-columns:minmax(340px,440px) 1fr;height:calc(100vh - 57px - 34px)}
 .editor,.preview{overflow:auto;padding:16px;min-width:0}
 .editor{display:flex;flex-direction:column;gap:12px}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;flex:none}
@@ -63,6 +63,9 @@ textarea{resize:vertical}
 .sums{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:0;font-size:14px}
 .sums dd{margin:0;text-align:right;font-weight:700}
 
+.signature{margin:0;font-size:10px;line-height:1.4;text-align:center;color:var(--muted)}
+.signature a{color:var(--accent)}
+.app-foot{height:34px;display:flex;align-items:center;justify-content:center;padding:0 10px;background:#fff;border-top:1px solid var(--line)}
 /* Documento A4 */
 .sheets{width:210mm;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 .sheet{width:210mm;height:297mm;background:#fff;padding:13mm 14mm 10mm;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(15,23,42,.14);overflow:hidden;font-size:13px}
@@ -125,6 +128,7 @@ textarea{resize:vertical}
   .tabs button{border:0;background:none;padding:12px;font-weight:800;color:var(--muted);border-bottom:3px solid transparent}
   .tabs .on{color:var(--accent);border-color:var(--accent)}
   .layout{display:block;height:auto}
+  .app-foot{height:auto;padding:8px 10px}
   .editor,.preview{padding:10px}
   .show-edit .preview{position:absolute;left:-10000px;width:100%}
   .show-view .editor{display:none}
@@ -134,7 +138,7 @@ textarea{resize:vertical}
 @page{size:A4;margin:0}
 @media print{
   body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .topbar,.tabs,.editor,.toast,.modal,.measure{display:none!important}
+  .topbar,.tabs,.app-foot,.editor,.toast,.modal,.measure{display:none!important}
   .layout,.preview{display:block!important;position:static!important;height:auto!important;overflow:visible!important;padding:0!important}
   .sheets{zoom:1!important;gap:0}
   .sheet{box-shadow:none;height:296.8mm;break-after:page}

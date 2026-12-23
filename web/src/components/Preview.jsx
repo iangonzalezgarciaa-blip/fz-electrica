@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, useState } from "react";
 import { CLIENT_FIELDS } from "../lib/store.js";
 import { addDays, clockTime, clp, hostOf, longDate, pct, safeUrl } from "../lib/format.js";
 import { lineTotal } from "../lib/calc.js";
+import Signature from "./Signature.jsx";
 
 const CONTACT = "+569 6581 6984 | felipe.ignacio.zagal@gmail.com";
 const DISCLAIMER = "Los precios presupuestados pueden variar, siendo mayores o menores, según existencias o stock disponible en tiendas al momento de la compra y/o sujetos a cambios dependiendo de la fecha.";
@@ -138,6 +139,7 @@ function Sheet({ info, number, total, children, bodyRef }) {
         <p><b>Contacto:</b> {CONTACT}</p>
         <p><b>Advertencia:</b> {DISCLAIMER}</p>
         {total > 1 && <p className="pageno">Página {number} de {total}</p>}
+        {number === total && <Signature />}
       </footer>
     </article>
   );
@@ -224,7 +226,7 @@ export default function Preview({ doc, info }) {
       </div>
 
       <div className="measure" aria-hidden="true">
-        <Sheet info={info} number={1} total={2} bodyRef={body} />
+        <Sheet info={info} number={2} total={2} bodyRef={body} />
         <Cover doc={doc} info={info} time={time} pages={2} parties sheetRef={cover} />
         <div className="measure-list" ref={measure}>
           <div className="block"><TableHead /></div>

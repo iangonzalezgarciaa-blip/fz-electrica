@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Editor from "./components/Editor.jsx";
 import Preview from "./components/Preview.jsx";
 import Saved from "./components/Saved.jsx";
+import Signature from "./components/Signature.jsx";
 import { KEYS, emptyDoc, normalize, read, write, resolve, uid } from "./lib/store.js";
 import { clockTime } from "./lib/format.js";
 
@@ -95,6 +96,8 @@ export default function App() {
         <Editor doc={doc} setDoc={setDoc} info={info} catalog={catalog} setCatalog={setCatalog} notify={notify} />
         <Preview doc={doc} info={info} />
       </main>
+
+      <footer className="app-foot"><Signature /></footer>
 
       {savedOpen && (
         <Saved
